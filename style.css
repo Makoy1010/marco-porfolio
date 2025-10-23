@@ -44,11 +44,11 @@ body {
 .profile {
     margin-left: 55px;
     margin-top: 40px;
-    width: 190px;
-    height: 190px;
+    width: 450px;   
+    height: 450px;  
     border-radius: 50%;
     object-fit: cover;
-    border: 3px solid #8b0000;
+    border: 5px solid #8b0000;
 }
 
 .right {
@@ -106,5 +106,6 @@ body {
     line-height: 1.5;
     text-align: center;
 }
+
 
 
