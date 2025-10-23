@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marco's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media1.css">
+</head>
+<body>
+    <section class="container">
+        <div class="left">
+            <h1 class="title">MY PORTFOLIO</h1>
+            <img src="imagee.jpg" alt="Marco" class="profile">
+        </div>
+
+        <div class="right">
+            <div class="nav">
+                <button>HOME</button>
+                <button>ABOUT</button>
+                <button>CONTACT US</button>
+            </div>
+
+            <div class="intro">
+                <p>Hi, I’m Marco</p>
+                <p class="quote">“The most annoying thing<br>
+                about idiocy is that you can’t<br>
+                explain it to an idiot.”</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="hamburger" id="hamburger">☰</div>
+
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+    hamburger.addEventListener('click', () => {
+        mobileNav.classList.toggle('active');
+    });
+    </script>
+</body>
+</html>
